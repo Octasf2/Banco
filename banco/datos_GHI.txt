@@ -1,0 +1,3 @@
+user,Gabriel García Moreno,1234567890
+user1,Jerónimo Carrión,2345678901
+user2,Javier Espinoza,3456789012
